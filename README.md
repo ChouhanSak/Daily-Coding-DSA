@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3471-find-the-largest-almost-missing-integer](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3312-sorted-gcd-pair-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3471-find-the-largest-almost-missing-integer](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/ChouhanSak/Daily-Coding-DSA/tree/master/3518-smallest-palindromic-rearrangement-ii) |
